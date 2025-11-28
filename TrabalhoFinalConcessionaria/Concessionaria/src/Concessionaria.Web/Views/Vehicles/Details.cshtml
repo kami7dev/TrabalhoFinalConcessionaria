@@ -1,0 +1,17 @@
+@model Concessionaria.Application.DTOs.VehicleDto
+
+@{
+    ViewData["Title"] = "Detalhes";
+}
+
+<h2>Detalhes do Veículo</h2>
+
+<div>
+    <p><strong>Modelo:</strong> @Model.Model</p>
+    <p><strong>Marca:</strong> @Model.BrandName</p>
+    <p><strong>Ano:</strong> @Model.Year</p>
+    <p><strong>Preço:</strong> R$ @Model.Price</p>
+</div>
+
+<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Editar</a>
+<a asp-action="Index" class="btn btn-secondary">Voltar</a>
